@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+        <application
+            android:allowBackup="true"
+            android:label="Daily Water Intake Calculator"
+            android:supportsRtl="true"
+            android:theme="@style/Theme.DailyWaterIntakeCalculator">
+
+            <activity
+                android:name=".Result"
+                android:exported="false" />
+
+            <activity
+                android:name=".Input"
+                android:exported="false" />
+
+            <activity
+                android:name=".PersonalInfo"
+                android:exported="false" />
+
+            <activity
+                android:name=".SplashActivity"
+                android:exported="true">
+
+                <intent-filter>
+                    <action android:name="android.intent.action.MAIN" />
+                    <category android:name="android.intent.category.LAUNCHER" />
+                </intent-filter>
+
+            </activity>
+
+        </application>
+
+    </manifest>

@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E9ECED"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <!-- Water Icon -->
+        <ImageView
+            android:id="@+id/imgWater"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:src="@drawable/ic_water_drop"
+            android:contentDescription="Water icon"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="40dp" />
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="25dp"
+            android:gravity="center"
+            android:text="Enter your weight and select your daily activity level."
+            android:textColor="#557080"
+            android:textSize="15sp"
+            app:layout_constraintTop_toBottomOf="@id/imgWater"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Weight Label -->
+        <ImageView
+            android:id="@+id/imgWeight"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:src="@drawable/ic_weight"
+            android:contentDescription="Weight icon"
+            app:layout_constraintTop_toBottomOf="@id/tvDescription"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:id="@+id/tvWeightLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="Weight (kg)"
+            android:textColor="#123B56"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/imgWeight"
+            app:layout_constraintTop_toTopOf="@id/imgWeight"
+            app:layout_constraintBottom_toBottomOf="@id/imgWeight" />
+
+        <!-- Weight Input -->
+        <EditText
+            android:id="@+id/etWeight"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#167CA5"
+            android:hint="Enter your weight"
+            android:inputType="numberDecimal"
+            android:padding="14dp"
+            android:textColor="#123B56"
+            android:textSize="15sp"
+            app:layout_constraintTop_toBottomOf="@id/imgWeight"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Activity Label Icon -->
+        <ImageView
+            android:id="@+id/imgActivity"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_marginTop="30dp"
+            android:src="@drawable/ic_activity"
+            android:contentDescription="Activity icon"
+            app:layout_constraintTop_toBottomOf="@id/etWeight"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Activity Label -->
+        <TextView
+            android:id="@+id/tvActivityLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="Activity Level"
+            android:textColor="#123B56"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/imgActivity"
+            app:layout_constraintTop_toTopOf="@id/imgActivity"
+            app:layout_constraintBottom_toBottomOf="@id/imgActivity" />
+
+        <!-- Activity Radio Group -->
+        <RadioGroup
+            android:id="@+id/radioGroupActivity"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:padding="10dp"
+            app:layout_constraintTop_toBottomOf="@id/imgActivity"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- Low Activity -->
+            <RadioButton
+                android:id="@+id/rbLow"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:buttonTint="#D42700"
+                android:drawableStart="@drawable/ic_low"
+                android:drawablePadding="15dp"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:text="Low Activity"
+                android:textColor="#123B56"
+                android:textColorLink="#EE0D7B8A"
+                android:textSize="15sp" />
+
+            <!-- Moderate Activity -->
+            <RadioButton
+                android:id="@+id/rbModerate"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:drawableStart="@drawable/ic_moderate"
+                android:drawablePadding="15dp"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:text="Moderate Activity"
+                android:textColor="#123B56"
+                android:textSize="15sp"
+                android:buttonTint="#167CA5" />
+
+            <!-- High Activity -->
+            <RadioButton
+                android:id="@+id/rbHigh"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:drawableStart="@drawable/ic_high"
+                android:drawablePadding="15dp"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:text="High Activity"
+                android:textColor="#123B56"
+                android:textSize="15sp"
+                android:buttonTint="#167CA5" />
+
+        </RadioGroup>
+
+        <!-- Calculate Button -->
+
+        <!-- Logout Button -->
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="#167CA5"
+            android:padding="14dp"
+            android:text="CALCULATE"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/radioGroupActivity" />
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#D5EDF6"
+            android:text="LOGOUT"
+            android:textColor="#167CA5"
+            app:layout_constraintTop_toBottomOf="@id/btnCalculate"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>
